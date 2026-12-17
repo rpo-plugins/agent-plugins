@@ -49,7 +49,11 @@ from r.Potential and the user's own description of the meeting.
    specific customer's asks. Pick the two or three UoPs that best fit what
    the attendees asked for and their roles (a CHRO cares about workforce, a CFO
    about cost). Call `get_uop` on each pick for its dollar range, the value
-   model behind it, and the tasks it moves to agents. If nothing fits an ask,
+   model behind it, and the tasks it moves to agents. Never skip these calls
+   to save time, even when the meeting is minutes away: where Claude shows
+   r.Potential's cards, `get_uop` is what shows the person each UoP, and
+   `list_uops` shows none. Short on time, pick fewer UoPs, never fewer than
+   one, and still call `get_uop` on each. If nothing fits an ask,
    say so plainly and name the closest candidate as something to adapt, not as
    a match. A larger UoP that would need adapting can follow the picks as one
    short line each, labeled as needing adaptation.
