@@ -20,6 +20,11 @@ from r.Potential and the user's own description of the meeting.
 
 ## Steps
 
+Say nothing about the company before the r.Potential calls are back: no
+quick answer first, and no talking points from general knowledge. Where
+Claude shows r.Potential's cards, the first thing the person sees is the
+account's card, with the brief under it.
+
 1. **Pin down the meeting.** From the request, get the company, the date if
    given, and who is attending. Ask one short question only if the company is
    missing; otherwise proceed and note any gaps in the brief.
@@ -45,15 +50,15 @@ from r.Potential and the user's own description of the meeting.
    avoid.
 
 4. **Show the library, then choose the UoPs.** Call `recommend_uops` for the
-   account first, always, even when the meeting is minutes away: where Claude
-   shows r.Potential's cards, it shows the person the account's work patterns
-   and UoPs in r.Potential's ranking, which they can open from there. That
-   ranking is by value, not by who is in the meeting, so then pick the two or
-   three UoPs that best fit what the attendees asked for and their roles (a
-   CHRO cares about workforce, a CFO about cost). When none of the ranked ones
-   fits, call `list_uops` to look through the whole library. Call `get_uop` on
-   each pick for its dollar range, the value model behind it, and the tasks
-   it moves to agents. Short on time, pick fewer UoPs, never fewer than one.
+   account first, always, even when the meeting is minutes away: it shows the
+   person the account's work patterns and UoPs in r.Potential's ranking, and
+   they can open any UoP from there. That ranking is by value, not by who is
+   in the meeting, so pick the two or three UoPs that best fit what the
+   attendees asked for and their roles (a CHRO cares about workforce, a CFO
+   about cost), and write about them from what `recommend_uops` returned.
+   When none of the ranked ones fits, call `list_uops` to look through the
+   whole library, and `get_uop` on a pick found there, since `list_uops`
+   gives one line each. Short on time, pick fewer UoPs, never fewer than one.
    If nothing fits an ask, say so plainly and name the closest candidate as
    something to adapt, not as a match. A larger UoP that would need adapting
    can follow the picks as one short line each, labeled as needing
@@ -77,8 +82,8 @@ Use these sections, in this order, and leave out any that have nothing in them.
   and what they have asked for or care about.
 - **What r.Potential brings.** The two or three chosen UoPs. For each: the
   title, why it fits this person's ask, the dollar range with its time basis,
-  which tasks move to agents and which stay with people, and any reason to be
-  careful with it.
+  what the agent would take on as r.Potential's summary describes it, and any
+  reason to be careful with it.
 - **How they compare to peers.** The hiring comparison as one or two
   questions to ask.
 - **Suggested shape for the meeting.** A short running order: what to open
@@ -101,8 +106,9 @@ Use these sections, in this order, and leave out any that have nothing in them.
   in a second word for the same figure. Pass on any gap it reports, such as
   UoPs that carry no dollar range.
 - **Do not invent.** If the CRM has no notes, or r.Potential has no library for
-  the company, say so. Never fill a gap with a plausible guess, and never
-  describe a UoP's tasks without having called `get_uop` for it.
+  the company, say so. Never fill a gap with a plausible guess, and describe
+  a UoP only from what r.Potential returned for it: its summary, or `get_uop`
+  for the task-by-task detail.
 - **One account at a time.** Do not mix in another company's or another
   sponsor's UoPs, even when the names look alike.
 - **No contact details in the brief.** Name people and their titles, but never
