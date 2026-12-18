@@ -47,11 +47,12 @@ quick answer first, and no talking points from general knowledge.
    for: the stated priorities, the problems they named, the things they said to
    avoid.
 
-4. **Choose the UoPs from the whole library.** Call `list_uops` for the
-   account, not only `recommend_uops`: the ranked top few rarely match a
-   specific customer's asks. Pick the two or three UoPs that best fit what
-   the attendees asked for and their roles (a CHRO cares about workforce, a CFO
-   about cost). Call `get_uop` on each pick for its dollar range, the value
+4. **Show the library, then choose the UoPs.** Call `recommend_uops` for the
+   account first, so the person sees its work patterns in r.Potential's
+   ranking. Then call `list_uops` for the account too: the ranked top few
+   rarely match a specific customer's asks. Pick the two or three UoPs that
+   best fit what the attendees asked for and their roles (a CHRO cares about
+   workforce, a CFO about cost). Call `get_uop` on each pick for its dollar range, the value
    model behind it, and the tasks it moves to agents. If nothing fits an ask,
    say so plainly and name the closest candidate as something to adapt, not as
    a match. A larger UoP that would need adapting can follow the picks as one
@@ -63,8 +64,7 @@ quick answer first, and no talking points from general knowledge.
    Call `get_industry_trends` only if the meeting is about the industry rather
    than this company.
 
-6. **Write the brief** in the shape below. End it by offering to show all of
-   the account's work patterns; if the person says yes, call `recommend_uops`.
+6. **Write the brief** in the shape below.
 
 ## The brief
 
