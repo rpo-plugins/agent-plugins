@@ -1,6 +1,6 @@
 ---
 name: account-meeting-prep
-description: Prepare a brief for an upcoming meeting with a company, using r.Potential's library of Units of Potential (UoPs), its AI-hiring comparison and industry trends, plus the relationship history from a CRM connector when one is connected (for example Salesforce through ClaudeForce). Use when someone asks to prep for, get ready for, or brief them on a meeting, call, workshop or visit with an account, or asks what to bring or say to a company.
+description: Prepare a brief for an upcoming meeting with a company, using r.Potential's library of Units of Potential (UoPs), its AI-hiring comparison and industry trends, plus the relationship history from a CRM connector when one is connected (for example Salesforce through ClaudeForce). Use when someone asks to prep for, get ready for, or brief them on a meeting, call, workshop or visit with an account, or asks what to bring or say to a company, even when the meeting is minutes away.
 ---
 
 # Account meeting prep
