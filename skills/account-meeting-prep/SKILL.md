@@ -44,19 +44,20 @@ from r.Potential and the user's own description of the meeting.
    for: the stated priorities, the problems they named, the things they said to
    avoid.
 
-4. **Choose the UoPs from the whole library.** Call `list_uops` for the
-   account, not only `recommend_uops`: the ranked top few rarely match a
-   specific customer's asks. Pick the two or three UoPs that best fit what
-   the attendees asked for and their roles (a CHRO cares about workforce, a CFO
-   about cost). Call `get_uop` on each pick for its dollar range, the value
-   model behind it, and the tasks it moves to agents. Never skip these calls
-   to save time, even when the meeting is minutes away: where Claude shows
-   r.Potential's cards, `get_uop` is what shows the person each UoP, and
-   `list_uops` shows none. Short on time, pick fewer UoPs, never fewer than
-   one, and still call `get_uop` on each. If nothing fits an ask,
-   say so plainly and name the closest candidate as something to adapt, not as
-   a match. A larger UoP that would need adapting can follow the picks as one
-   short line each, labeled as needing adaptation.
+4. **Show the library, then choose the UoPs.** Call `recommend_uops` for the
+   account first, always, even when the meeting is minutes away: where Claude
+   shows r.Potential's cards, it shows the person the account's work patterns
+   and UoPs in r.Potential's ranking, which they can open from there. That
+   ranking is by value, not by who is in the meeting, so then pick the two or
+   three UoPs that best fit what the attendees asked for and their roles (a
+   CHRO cares about workforce, a CFO about cost). When none of the ranked ones
+   fits, call `list_uops` to look through the whole library. Call `get_uop` on
+   each pick for its dollar range, the value model behind it, and the tasks
+   it moves to agents. Short on time, pick fewer UoPs, never fewer than one.
+   If nothing fits an ask, say so plainly and name the closest candidate as
+   something to adapt, not as a match. A larger UoP that would need adapting
+   can follow the picks as one short line each, labeled as needing
+   adaptation.
 
 5. **Add the peer view.** Call `compare_ai_hiring_to_competitors` for the
    account. Use it as a question for the meeting, not a verdict: where the
