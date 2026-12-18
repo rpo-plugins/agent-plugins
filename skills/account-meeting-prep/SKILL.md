@@ -27,8 +27,11 @@ quick answer first, and no talking points from general knowledge.
    given, and who is attending. Ask one short question only if the company is
    missing; otherwise proceed and note any gaps in the brief.
 
-2. **Find the account in r.Potential.** Call `list_accounts`, then pick the
-   account whose name matches the company. Names can differ between systems
+2. **Find the account in r.Potential.** Pass the company's name as the
+   `account` of the r.Potential calls in step 4; most names match as given.
+   Call `list_accounts` only when that name is not found or could be more than
+   one account, since it shows the person their whole account list. Then pick
+   the account whose name matches the company. Names can differ between systems
    ("Northwind" and "NorthWind Traders", "NWT" and "Northwind Traders"): match
    on the meaning, and if two accounts could be the one, ask which. An account
    can also have sponsor copies, named like "Northwind Traders (Contoso
