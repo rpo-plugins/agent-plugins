@@ -6,7 +6,7 @@ modeled dollar range and the tasks that move to agents.
 
 ## What's included
 
-- **The r.Potential connector** (`.mcp.json`), at
+- **The r.Potential connector**, at
   `https://api.rpotential.ai/mcp/library/`. You sign in with your r.Potential
   account the first time Claude uses it.
 - **Skills:**
@@ -21,9 +21,9 @@ modeled dollar range and the tasks that move to agents.
 - Optional: a CRM connector in Claude, such as Salesforce, for the
   relationship half of a brief. The skill only reads from it.
 
-## Install
+## Getting started
 
-In Claude, add the plugin from the Plugins directory. Then try:
+Add the plugin in Claude's Plugins directory. Then try:
 
 > Prep me for tomorrow's meeting with Northwind Traders.
 
