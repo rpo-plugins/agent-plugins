@@ -1,6 +1,6 @@
 ---
 name: account-meeting-prep
-description: Prepare a brief for an upcoming meeting with a company, using r.Potential's library of Units of Potential (UoPs), its AI-hiring comparison and industry trends, plus the relationship history from a CRM connector when one is connected (for example Salesforce through ClaudeForce). Use when someone asks to prep for, get ready for, or brief them on a meeting, call, workshop or visit with an account, or asks what to bring or say to a company.
+description: Prepare a brief for an upcoming meeting with a company, using r.Potential's library of Units of Potential (UoPs), its AI-hiring comparison and industry trends, plus the relationship history from a CRM connector when one is connected (for example Salesforce through ClaudeForce). Use when someone asks to prep for, get ready for, or brief them on a meeting, call, workshop or visit with an account, says they have a call with a company, or asks what to talk about, bring or say to a company, even when the meeting is minutes away.
 ---
 
 # Account meeting prep
@@ -20,12 +20,18 @@ from r.Potential and the user's own description of the meeting.
 
 ## Steps
 
+Say nothing about the company before the r.Potential calls are back: no
+quick answer first, and no talking points from general knowledge.
+
 1. **Pin down the meeting.** From the request, get the company, the date if
    given, and who is attending. Ask one short question only if the company is
    missing; otherwise proceed and note any gaps in the brief.
 
-2. **Find the account in r.Potential.** Call `list_accounts`, then pick the
-   account whose name matches the company. Names can differ between systems
+2. **Find the account in r.Potential.** Pass the company's name as the
+   `account` of the r.Potential calls in step 4; most names match as given.
+   Call `list_accounts` only when that name is not found or could be more than
+   one account, since it shows the person their whole account list. Then pick
+   the account whose name matches the company. Names can differ between systems
    ("Northwind" and "NorthWind Traders", "NWT" and "Northwind Traders"): match
    on the meaning, and if two accounts could be the one, ask which. An account
    can also have sponsor copies, named like "Northwind Traders (Contoso
@@ -44,11 +50,12 @@ from r.Potential and the user's own description of the meeting.
    for: the stated priorities, the problems they named, the things they said to
    avoid.
 
-4. **Choose the UoPs from the whole library.** Call `list_uops` for the
-   account, not only `recommend_uops`: the ranked top few rarely match a
-   specific customer's asks. Pick the two or three UoPs that best fit what
-   the attendees asked for and their roles (a CHRO cares about workforce, a CFO
-   about cost). Call `get_uop` on each pick for its dollar range, the value
+4. **Show the library, then choose the UoPs.** Call `recommend_uops` for the
+   account first, so the person sees its work patterns in r.Potential's
+   ranking. Then call `list_uops` for the account too: the ranked top few
+   rarely match a specific customer's asks. Pick the two or three UoPs that
+   best fit what the attendees asked for and their roles (a CHRO cares about
+   workforce, a CFO about cost). Call `get_uop` on each pick for its dollar range, the value
    model behind it, and the tasks it moves to agents. If nothing fits an ask,
    say so plainly and name the closest candidate as something to adapt, not as
    a match. A larger UoP that would need adapting can follow the picks as one
