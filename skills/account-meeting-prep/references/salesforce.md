@@ -65,4 +65,4 @@ r.Potential holds as one account; say so in the brief when that happens.
 
 - Do not call `dispatch`, or anything else that writes to Salesforce.
 - Do not treat r.Potential's dollar ranges as opportunity amounts or roll them
-  into pipeline totals.
+  into sales totals.

@@ -21,9 +21,7 @@ modeled dollar range and the tasks that move to agents.
 - Optional: a CRM connector in Claude, such as Salesforce, for the
   relationship half of a brief. The skill only reads from it.
 
-## Getting started
-
-Add the plugin in Claude's Plugins directory. Then try:
+## Example
 
 > Prep me for tomorrow's meeting with Northwind Traders.
 

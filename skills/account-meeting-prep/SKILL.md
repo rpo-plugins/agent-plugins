@@ -87,7 +87,7 @@ Use these sections, in this order, and leave out any that have nothing in them.
 
 - **Say where each fact came from.** Mark relationship facts as coming from the
   CRM and UoPs, ranges and peer figures as coming from r.Potential.
-- **Never add UoP ranges together, and never present them as pipeline or
+- **Never add UoP ranges together, and never present them as a sales
   forecast.** Each range is modeled for its own UoP; two UoPs can cover
   overlapping work, so a sum overstates the total. A range is the customer's
   value, not the price of a deal.
