@@ -1,7 +1,7 @@
 {
   "name": "rpotential",
   "displayName": "r.Potential",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "r.Potential in Claude: the r.Potential connector plus skills that use it, starting with account meeting prep.",
   "author": {
     "name": "r.Potential",
